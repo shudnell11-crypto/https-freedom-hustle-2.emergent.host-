@@ -6,6 +6,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "../components/ui/accordion";
+import ExitIntentPopup from "../components/ExitIntentPopup";
 import { 
   Sparkles, 
   Clock, 
