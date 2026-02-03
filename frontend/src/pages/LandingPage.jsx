@@ -498,6 +498,9 @@ const Footer = () => (
 const LandingPage = () => {
   return (
     <div className="min-h-screen bg-[#F4F1DE]">
+      {/* Exit Intent Popup */}
+      <ExitIntentPopup />
+      
       {/* Subtle texture overlay */}
       <div className="texture-overlay"></div>
       
