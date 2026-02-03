@@ -79,6 +79,29 @@ async def get_status_checks():
     
     return status_checks
 
+# Email Lead Endpoints
+@api_router.post("/leads", response_model=EmailLead)
+async def create_email_lead(input: EmailLeadCreate):
+    # Check if email already exists
+    existing = await db.email_leads.find_one({"email": input.email}, {"_id": 0})
+    if existing:
+        return EmailLead(**existing)
+    
+    lead_obj = EmailLead(**input.model_dump())
+    doc = lead_obj.model_dump()
+    doc['created_at'] = doc['created_at'].isoformat()
+    
+    await db.email_leads.insert_one(doc)
+    return lead_obj
+
+@api_router.get("/leads", response_model=List[EmailLead])
+async def get_email_leads():
+    leads = await db.email_leads.find({}, {"_id": 0}).to_list(1000)
+    for lead in leads:
+        if isinstance(lead.get('created_at'), str):
+            lead['created_at'] = datetime.fromisoformat(lead['created_at'])
+    return leads
+
 # Include the router in the main app
 app.include_router(api_router)
 
