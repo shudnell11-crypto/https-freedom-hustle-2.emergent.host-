@@ -1,34 +1,87 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* App-specific styles */
+.hero-image-mask {
+    clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.card-hover {
+    transition: all 0.3s ease-out;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
+.card-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+.btn-primary {
+    background-color: #E07A5F;
     color: white;
+    transition: all 0.3s ease;
 }
 
-.App-link {
-    color: #61dafb;
+.btn-primary:hover {
+    background-color: #D06A4F;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(224, 122, 95, 0.35);
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.btn-secondary {
+    background-color: #81B29A;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #71A28A;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(129, 178, 154, 0.35);
+}
+
+/* Glass morphism */
+.glass {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Texture overlay */
+.texture-overlay {
+    position: fixed;
+    inset: 0;
+    background-image: url('https://www.transparenttextures.com/patterns/cream-paper.png');
+    background-repeat: repeat;
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* FAQ accordion styles */
+.faq-item {
+    border-bottom: 1px solid rgba(61, 64, 91, 0.1);
+}
+
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+/* Image styles */
+.hero-img {
+    object-fit: cover;
+    border-radius: 1.5rem;
+}
+
+/* Marquee styles */
+.marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.marquee-content {
+    display: inline-flex;
+    gap: 3rem;
+}
+
+/* Section background pattern */
+.pattern-dots {
+    background-image: radial-gradient(#3D405B 1px, transparent 1px);
+    background-size: 20px 20px;
 }
