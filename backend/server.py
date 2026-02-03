@@ -47,7 +47,7 @@ class EmailLead(BaseModel):
     created_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
 
 class EmailLeadCreate(BaseModel):
-    email: str
+    email: EmailStr
     source: str = "exit_intent"
 
 # Add your routes to the router instead of directly to app
