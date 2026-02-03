@@ -113,8 +113,8 @@ const PainPointsSection = () => (
         <div className="md:col-span-5 order-2 md:order-1">
           <div className="relative rounded-3xl overflow-hidden">
             <img
-              src="https://images.unsplash.com/photo-1708980047188-5ccac0ca82ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwxfHxzdHJlc3NlZCUyMG9mZmljZSUyMHdvcmtlciUyMGhvbGRpbmclMjBoZWFkfGVufDB8fHx8MTc3MDE1MDU4N3ww&ixlib=rb-4.1.0&q=85"
-              alt="Stressed office worker"
+              src="https://images.unsplash.com/photo-1758598306663-4874b2aff114?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwxfHx0aXJlZCUyMGV4aGF1c3RlZCUyMG9mZmljZSUyMHdvcmtlciUyMGRlc2slMjBidXJub3V0fGVufDB8fHx8MTc3MDE1MTk2Mnww&ixlib=rb-4.1.0&q=85"
+              alt="Exhausted office worker at desk"
               className="w-full h-auto rounded-3xl opacity-80"
               data-testid="pain-points-image"
             />
